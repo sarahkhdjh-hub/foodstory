@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>누구의 음식일까?</title>
+  
+<style> {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'GangwonEducationTteontteon';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2201-2@1.0/GangwonEduPowerExtraBoldA.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+body {
+  font-family: 'GangwonEducationTteontteon', 'Noto Sans KR', sans-serif;
+  background: #fffaf2;
+  color: #333;
+  line-height: 1.6;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #87DCF3, #FFB8ED);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 25px;
+  color: white;
+  border-radius: 10px;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.2) ;
+}
+
+.navbar .logo {
+  font-weight: 700;
+  font-size: 30px;
+}
+
+.navbar nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.hero {
+  background: url("https://images.unsplash.com/photo-1725075164176-044042e9046c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=2340");
+  background-size: cover; background-position: bottom;
+  color: #fff;
+  text-align: center;
+  margin-top: 20px;
+  padding: 100px;
+  border-radius: 10px;
+}
+
+.hero-text h2 {
+  font-size: 40px;
+  font-weight: 700;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.2)
+}
+
+.hero-text span {
+  color: #fffbea;
+}
+
+.hero-text p {
+  margin-top: 16px;
+  font-size: 17px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  text-shadow: 4px 4px 6px rgba(0,0,0,0.5)
+}
+
+
+.cards {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 32px;
+  color: #F387D8;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-content h3 {
+  color: #F387D8;
+  margin-bottom: 0.5rem;
+}
+
+.card-content p {
+  color: #555;
+  font-size: 16px;
+}
+
+
+.about {
+  background: radial-gradient(#C3EDF9,#fffaf2);
+  background-position: center;
+  padding: 70px 32px;
+  text-align: center;
+}
+
+.about h2 {
+  color: #F387D8;
+  margin-bottom: 16px;
+}
+
+.about p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.stories {
+  padding: 20px;
+  text-align: center;
+  margin: 20px;
+  font-size: 17px;
+  color: #444;
+}
+
+.stories h2 {
+  color: #F387D8;
+  margin-bottom: 16px;
+  font-size: 32px;
+}
+
+.stories p {
+  background: #C3EDF9;
+  padding: 32px;
+  text-align: center;
+  margin: 20px;
+  font-size: 17px;
+  color: #444;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.stories img {
+  border-radius: 10px; 
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  max-width: 500px;
+}
+
+
+.footer {
+  background: linear-gradient(90deg, #87DCF3, #FFB8ED);
+  color: white;
+  text-align: center;
+  padding: 16px;
+  font-size: 15px;
+  border-radius: 10px;
+}
+</style>
+
+<body>
+  <header class="navbar">
+    <h1 class="logo">Foodie Story</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Stories</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Origin of Our Favourite Meal</h2>
+      <p>Every bite tells a story — from ancient spices to global dishes, explore how food connects cultures and generations.</p>
+    </div>
+  </section>
+
+ <section class="about">
+    <h2>Why Learn About Food History?</h2>
+    <p>Understanding food origins helps us appreciate the cultural roots behind what we eat today. Every dish is a piece of history — rich with flavor, memory, and meaning.</p>
+  </section>
+
+  <section class="cards">
+    <h2 class="section-title">Famous Food Stories</h2>
+    <div class="card-grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1679542205038-31acae04151a?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=987" alt="Curry">
+        <div class="card-content">
+          <h3>The Curry Expedition</h3>
+          <p>From India to the world — a blend of spice, migration, and cultural exchange that shaped global cuisine.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1714735655425-3ba510c2f8f7?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1493" alt="Bread">
+        <div class="card-content">
+          <h3>Bread Across Time</h3>
+          <p>Once a simple survival food, now a symbol of comfort. Discover how every culture bakes its own history.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1641896482215-2d049113cb00?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=2070" alt="Chocolate">
+        <div class="card-content">
+          <h3>Chocolate’s Evolution</h3>
+          <p>From sacred Aztec drink to worldwide dessert obsession — a story of sweetness, trade, and transformation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stories"> <h2>The Curry Expedition</h2>
+    <img src="https://images.unsplash.com/photo-1631452180539-96aca7d48617?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=2340">
+    <p>Curry isn’t just food. It’s a spoonful of history, culture, and people’s stories. Born in India, this spiced dish traveled across oceans and time, becoming a beloved comfort food around the world. The roots of curry go back to ancient India and the Indus Valley Civilization. People used spices like turmeric, coriander, and cumin to cook stews with meat or vegetables. They didn’t call it “curry” back then, but the idea of a spice-based stew was already alive. Spices were precious — used not only in food, but also in medicine and rituals. In the 18th–19th centuries, during British colonial rule in India, curry made its way to Europe. British people who lived in India missed the flavors and brought recipes back home. In 1747, the first English cookbook mentioned “Currey.” From there, curry became known as an exotic, special dish in Europe.</p>
+  </section>
+
+  <section class="stories"> <h2>Bread Across Time</h2>
+    <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1632">
+    <p>Bread is one of the world’s oldest prepared foods.Its story begins over 10,000 years ago during the Neolithic era, when humans first began farming. Ancient people discovered that grinding grains like wheat and barley into flour, mixing them with water, and baking them on hot stones created something delicious and filling — the first form of flatbread. Archaeologists even found bread-like crumbs in Jordan that date back more than 14,000 years, made by hunter-gatherers long before farming began! Today, bread remains a symbol of home, culture, and comfort. From French baguettes and Korean milk bread to Indian naan and Mexican tortillas, every culture has its own way of breaking bread — both literally and spiritually.</p>
+  </section>
+
+  <section class="stories"> <h2>Chocolate’s Evolution</h2>
+    <img src="https://images.unsplash.com/photo-1686578220035-eb8530720b5b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1470">
+    <p>Chocolate comes from the cacao tree, which grows in Central and South America. The Maya and Aztec people were the first to use cacao. They made a bitter drink with cacao, chili, and water — and believed it was a gift from the gods. Cacao beans were even used as money! In the 1500s, Spanish explorers brought cacao to Europe. People found it bitter at first, but after adding sugar and milk, it became a popular luxury drink. Soon, chocolate spread across Europe and became loved by many. Now, chocolate is enjoyed all over the world — from Swiss truffles and Mexican mole to Korean choco bread. It’s not just candy, but also part of culture and comfort.</p>
+  </section>
+
+ 
+
+  <footer class="footer">
+    <p>© 2025 Foodie Story | For food lovers everywhere.</p>
+  </footer>
+</body>
+</html>
+
+
